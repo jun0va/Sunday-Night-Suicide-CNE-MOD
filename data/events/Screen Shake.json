@@ -1,0 +1,15 @@
+{
+    "params":
+    [
+        {
+            "name": "Camera shake",
+            "type": "String",
+            "defaultValue": "1, 0.05"
+        },
+        {
+            "name": "Value 2: HUD shake",
+            "type": "String",
+            "defaultValue": "1, 0.05"
+        }
+    ]
+}

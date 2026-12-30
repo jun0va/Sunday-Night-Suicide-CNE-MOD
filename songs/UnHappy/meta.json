@@ -1,0 +1,15 @@
+{
+	"color": "#b0b0b0",
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"normal"
+	],
+	"icon": "icon-sadmouse",
+	"volume": 1,
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "UnHappy",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 100
+}

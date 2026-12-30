@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-week-character>
+<char x="-20" y="-25">
+	<anim name="idle"       anim="M GF Idle"  fps="24"    loop="true" forced="true"/>
+</char>

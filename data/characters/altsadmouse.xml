@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="-40" y="115" sprite="altsadmouse_assets" camx="-210" camy="-95" icon="icon-altsadmouse" color="#AFAFAF" holdTime="6.1">
+	<anim name="idle" anim="Sadmouse Idle"/>
+	<anim name="singLEFT" anim="Sadmouse Left" x="5" y="72"/>
+	<anim name="singDOWN" anim="Sadmouse Down" x="45" y="105"/>
+	<anim name="singUP" anim="Sadmouse Up" x="45" y="106"/>
+	<anim name="singRIGHT" anim="Sadmouse Right" x="43" y="-17"/>
+	<anim name="singLEFT-loop" anim="Sadmouse Left" x="5" y="72"/>
+	<anim name="singDOWN-loop" anim="Sadmouse Down" x="45" y="105"/>
+	<anim name="singUP-loop" anim="Sadmouse Up" x="45" y="106"/>
+	<anim name="singRIGHT-loop" anim="Sadmouse Right" x="43" y="-17"/>
+</character>

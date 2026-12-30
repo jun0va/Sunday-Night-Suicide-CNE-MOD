@@ -1,0 +1,15 @@
+{
+    "params":
+    [
+        {
+            "name": "Value 1: Camera zoom add",
+            "type": "String",
+            "defaultValue": "0.015"
+        },
+        {
+            "name": "Value 2: UI zoom add",
+            "type": "String",
+            "defaultValue": "0.03"
+        }
+    ]
+}

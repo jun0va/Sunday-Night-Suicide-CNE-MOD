@@ -1,0 +1,15 @@
+{
+	"color": "#afafaf",
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"normal"
+	],
+	"icon": "icon-altsadmouse",
+	"volume": 1,
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Smile",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 65
+}

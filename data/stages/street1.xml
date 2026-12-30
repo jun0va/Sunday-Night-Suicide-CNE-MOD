@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage name="street1" folder="/" zoom="0.9" startCamPosX="600" startCamPosY="400">
+	<sprite name="bg" sprite="street1" x="-200" y="-400" scale="1.3" scroll="0.9"/>
+	<girlfriend x="450" y="175"/>
+	<dad/>
+	<boyfriend/>
+</stage>

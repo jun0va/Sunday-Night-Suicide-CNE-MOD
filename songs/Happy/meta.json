@@ -1,0 +1,16 @@
+{
+	"customValues": {},
+	"color": "#4b4b4b",
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"normal"
+	],
+	"icon": "icon-happymouse",
+	"volume": 1,
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Happy",
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 110
+}
